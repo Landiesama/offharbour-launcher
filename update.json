@@ -2,7 +2,7 @@
   "schema": 2,
   "component": "launcher",
   "channel": "stable",
-  "version": "1.4.0",
+  "version": "1.4.1",
   "minLauncher": "1.0.0",
   "files": [],
   "notes": "",
@@ -10,13 +10,13 @@
     {
       "kind": "launcher",
       "id": "offharbour",
-      "version": "1.4.0",
+      "version": "1.4.1",
       "min_bundle": "0.5.0",
       "max_bundle": null,
       "artifact": {
-        "url": "https://github.com/Landiesama/offharbour-launcher/releases/download/v1.4.0/Offharbour-launcher-1.4.0.zip",
-        "size": 72786957,
-        "sha256": "2767382ebd789f05fbe6a2978d156f386e888a875cc954b9f0f199b3554418e9"
+        "url": "https://github.com/Landiesama/offharbour-launcher/releases/download/v1.4.1/Offharbour-launcher-1.4.1.zip",
+        "size": 72786670,
+        "sha256": "d283ea28ab51a6ac95b05a380bbf4e283a36d456ca0aa2eaff5d430b365b1d03"
       },
       "files": [
         {
@@ -287,7 +287,7 @@
         {
           "path": "_internal/base_library.zip",
           "size": 1443565,
-          "sha256": "01d9d1e3a1c2c29e61de291e3818864524e1630c21ca115c0ad63e671f38d1b5"
+          "sha256": "15fdbd2d626f53d194e365b0c18a3a4dc7c9abb21bb43a8834f8b681f6cd7cf1"
         },
         {
           "path": "_internal/clr_loader/ffi/dlls/amd64/ClrLoader.dll",
@@ -397,7 +397,7 @@
         {
           "path": "_internal/plugins/offharbour_deploy/plugin.json",
           "size": 1234,
-          "sha256": "a7203e3119eeee25c560dc339d07eb9f4a3ba976649339a72834220dc826a005"
+          "sha256": "1216c7db8025113b91df5ddf5e57e6d90752d071f8181a3de1dd0b46eb8fce02"
         },
         {
           "path": "_internal/plugins/offharbour_deploy/plugin.py",
@@ -941,8 +941,8 @@
         },
         {
           "path": "Offharbour.exe",
-          "size": 6463414,
-          "sha256": "204dcc70de88e22c72b7358f0cc430eb0b7ddc5edd64628cd76843ed73724991"
+          "size": 6463417,
+          "sha256": "035c20cd80a0e55e4d26ee4db647cbc9e3f97fc87fece133bad160a9cb06f7c3"
         },
         {
           "path": "Offharbour.exe.config",
