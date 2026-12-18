@@ -1,0 +1,956 @@
+{
+  "schema": 2,
+  "component": "launcher",
+  "channel": "stable",
+  "version": "1.2.0",
+  "minLauncher": "1.0.0",
+  "files": [],
+  "notes": "",
+  "components": [
+    {
+      "kind": "launcher",
+      "id": "offharbour",
+      "version": "1.2.0",
+      "min_bundle": "0.5.0",
+      "max_bundle": null,
+      "artifact": {
+        "url": "https://github.com/Landiesama/offharbour-launcher/releases/download/v1.2.0/Offharbour-launcher-1.2.0.zip",
+        "size": 72781707,
+        "sha256": "8582ef2790cde33dd7124ae355a12d34db95655d6d31b192cb13d7e19efc3252"
+      },
+      "files": [
+        {
+          "path": "_internal/_asyncio.pyd",
+          "size": 65304,
+          "sha256": "746bc8fa88282afe19dc60e426cc0a75bea3bd137cca06a0b57a30bd31459403"
+        },
+        {
+          "path": "_internal/_bz2.pyd",
+          "size": 84760,
+          "sha256": "00b8ca9a338d2b47285c9e56d6d893db2a999b47216756f18439997fb80a56e3"
+        },
+        {
+          "path": "_internal/_cffi_backend.cp311-win_amd64.pyd",
+          "size": 179712,
+          "sha256": "0b5c05bf3e9da14c33566d2c546fb7618ac7fc2b89365a66cfb1082ffe3d898d"
+        },
+        {
+          "path": "_internal/_ctypes.pyd",
+          "size": 124696,
+          "sha256": "c148292328f0aab7863af82f54f613961e7cb95b7215f7a81cafaf45bd4c42b7"
+        },
+        {
+          "path": "_internal/_decimal.pyd",
+          "size": 255768,
+          "sha256": "980a63f2b39cf16910f44384398e25f24482346a482addb00de42555b17d4278"
+        },
+        {
+          "path": "_internal/_elementtree.pyd",
+          "size": 128792,
+          "sha256": "02e30b6a2bee5be5336e40a9c89575603051bde86f9c9cdc78b7fa7d9b7bd1f0"
+        },
+        {
+          "path": "_internal/_hashlib.pyd",
+          "size": 65304,
+          "sha256": "87dd0c858620287454fd6d31d52b6a48eddbb2a08e09e8b2d9fdb0b92200d766"
+        },
+        {
+          "path": "_internal/_lzma.pyd",
+          "size": 159512,
+          "sha256": "f5e01b516c2c23035f7703e23569dec26c5616c05a929b2580ae474a5c6722c5"
+        },
+        {
+          "path": "_internal/_multiprocessing.pyd",
+          "size": 34584,
+          "sha256": "975c1947798e3c39898c86675ca1eb68249f77361f41f172f9800275227213b9"
+        },
+        {
+          "path": "_internal/_overlapped.pyd",
+          "size": 51480,
+          "sha256": "ca106e4dfdeafeabf9e98956d3d8d0cb73e109f1a96f1a7e35bc47dbd7c7e164"
+        },
+        {
+          "path": "_internal/_queue.pyd",
+          "size": 32024,
+          "sha256": "3f8e7e6aa13b417acc78b63434fb1144e6319a010a9fc376c54d6e69b638fe4c"
+        },
+        {
+          "path": "_internal/_socket.pyd",
+          "size": 79640,
+          "sha256": "a19e3c7c03ef1b5625790b1c9c42594909311ab6df540fbf43c6aa93300ab166"
+        },
+        {
+          "path": "_internal/_ssl.pyd",
+          "size": 178456,
+          "sha256": "ba5388d6a6557d431e086734a3323621dc447f63ba299b0a815e5837cf869678"
+        },
+        {
+          "path": "_internal/_uuid.pyd",
+          "size": 25368,
+          "sha256": "e6aa7f1637e211251c9d6f467203b2b6d85e5bc2d901699f2a55af637fa89250"
+        },
+        {
+          "path": "_internal/api-ms-win-core-console-l1-1-0.dll",
+          "size": 22584,
+          "sha256": "d3d116355c11814d9ac1a0630b9dade78d2c4c05f4840d3da611858c9fdd8396"
+        },
+        {
+          "path": "_internal/api-ms-win-core-datetime-l1-1-0.dll",
+          "size": 22560,
+          "sha256": "acea9ccd09e4e21c9ac6738262e7e36fd4dea79e5d8e7fe7bdfb6b5451444319"
+        },
+        {
+          "path": "_internal/api-ms-win-core-debug-l1-1-0.dll",
+          "size": 22584,
+          "sha256": "1751cf9e48670352e008aa645d667f2b3b00f7848b62eaf8fc3621d05a35a7f4"
+        },
+        {
+          "path": "_internal/api-ms-win-core-errorhandling-l1-1-0.dll",
+          "size": 22560,
+          "sha256": "a198828ee614ded7531874f14ef0c5a36d719f30afd9d10fce97c80a81734c13"
+        },
+        {
+          "path": "_internal/api-ms-win-core-fibers-l1-1-0.dll",
+          "size": 22584,
+          "sha256": "8367f476ee23fb01a604ef240f502b19015387c1a8256d2087ea14be5ec1ad4d"
+        },
+        {
+          "path": "_internal/api-ms-win-core-file-l1-1-0.dll",
+          "size": 26656,
+          "sha256": "76e6bedd6d25dd00b21996e1446f0b56394401be1822fa5411f7a6bf7f0fea4c"
+        },
+        {
+          "path": "_internal/api-ms-win-core-file-l1-2-0.dll",
+          "size": 22584,
+          "sha256": "012388b87891f51fbccc036f673e811a6c0aca80b5f824a4eb503800651b40b6"
+        },
+        {
+          "path": "_internal/api-ms-win-core-file-l2-1-0.dll",
+          "size": 22560,
+          "sha256": "89f2a0da7a6aac95b3b8019ab8d432edb68cb927ff2bae21e83a6440202d416b"
+        },
+        {
+          "path": "_internal/api-ms-win-core-handle-l1-1-0.dll",
+          "size": 22584,
+          "sha256": "31914c5f3d51c01a2db761d28f9746967ed25f5c7f309daa55d874169c3de33d"
+        },
+        {
+          "path": "_internal/api-ms-win-core-heap-l1-1-0.dll",
+          "size": 22560,
+          "sha256": "9345f32a6d67dff5e97113ed35cff15019621005a6a5c90365a25e73783c979d"
+        },
+        {
+          "path": "_internal/api-ms-win-core-interlocked-l1-1-0.dll",
+          "size": 22584,
+          "sha256": "2e768873f86e3e0f3c5281c343340c29bcb2e3b9590301c0450ad0abaae2ad84"
+        },
+        {
+          "path": "_internal/api-ms-win-core-libraryloader-l1-1-0.dll",
+          "size": 22560,
+          "sha256": "7b9d5e70cbe3e4d086417c6cdc8250eb5fdf88447e1e5b01e4301a267ab5c2ec"
+        },
+        {
+          "path": "_internal/api-ms-win-core-localization-l1-2-0.dll",
+          "size": 22560,
+          "sha256": "61efba985ea636df81f7fd7ac8f7f393a4e1209f9efdfae91a566aa28102cafd"
+        },
+        {
+          "path": "_internal/api-ms-win-core-memory-l1-1-0.dll",
+          "size": 22584,
+          "sha256": "bc9980e5e242f209b3d7341203dd2435ad5b5f746ace40fddf4187c25153e6cd"
+        },
+        {
+          "path": "_internal/api-ms-win-core-namedpipe-l1-1-0.dll",
+          "size": 22584,
+          "sha256": "bf3dee28e443e6d8b31dc32d71f54c5c00d811ce9574f0bef929cdfbed50b518"
+        },
+        {
+          "path": "_internal/api-ms-win-core-processenvironment-l1-1-0.dll",
+          "size": 22584,
+          "sha256": "e0da6d1e88e564951dccbf2c294bf8da03900af5018c13ebcec7baf7d67fccb1"
+        },
+        {
+          "path": "_internal/api-ms-win-core-processthreads-l1-1-0.dll",
+          "size": 22584,
+          "sha256": "5680dbd8e8dcce9c15db208a10d0013a7019cf36d68b64756648380ebcf7d95e"
+        },
+        {
+          "path": "_internal/api-ms-win-core-processthreads-l1-1-1.dll",
+          "size": 22584,
+          "sha256": "98e93b6d02968766a338ed51e24ebfea385a67a7890ea5b05f043a2fe469ca60"
+        },
+        {
+          "path": "_internal/api-ms-win-core-profile-l1-1-0.dll",
+          "size": 22584,
+          "sha256": "217b8852336ef73b61d46a631a093bc6bad8fe0210003e8c050f58fe26abe91d"
+        },
+        {
+          "path": "_internal/api-ms-win-core-rtlsupport-l1-1-0.dll",
+          "size": 22560,
+          "sha256": "786292b35a905c7234f9351779d63f68e9a06434fc9cfc72a09f17e2575bfcbf"
+        },
+        {
+          "path": "_internal/api-ms-win-core-string-l1-1-0.dll",
+          "size": 22600,
+          "sha256": "c3f54dabfbcd952d67f07bda35abcbfc2416fdf85eede11558b9c3f3c69848de"
+        },
+        {
+          "path": "_internal/api-ms-win-core-synch-l1-1-0.dll",
+          "size": 22584,
+          "sha256": "2b92e3e71ab0f5b253b822f51acb9840db1109521bc6e5d9ae71d27449032648"
+        },
+        {
+          "path": "_internal/api-ms-win-core-synch-l1-2-0.dll",
+          "size": 22560,
+          "sha256": "2d600d9c26433514eec4583bc4d647d3d943129297b6da4fa17cec871f2c26da"
+        },
+        {
+          "path": "_internal/api-ms-win-core-sysinfo-l1-1-0.dll",
+          "size": 22584,
+          "sha256": "20a14740d6db6822dd44d565e5364ee06609f365188206af313d755daa896ce9"
+        },
+        {
+          "path": "_internal/api-ms-win-core-timezone-l1-1-0.dll",
+          "size": 22584,
+          "sha256": "766d43b608d89d1389a384b87cf9bdded33c58aa7cccf27e7531f284c3b12217"
+        },
+        {
+          "path": "_internal/api-ms-win-core-util-l1-1-0.dll",
+          "size": 22584,
+          "sha256": "8a193c8b12ffdcdca577f1bdbcabd51865d7cd70bb44b2856aa55e77eab152dc"
+        },
+        {
+          "path": "_internal/api-ms-win-crt-conio-l1-1-0.dll",
+          "size": 22584,
+          "sha256": "95b5038b8ebe00d59ffd3760a7d29e37c9f41db3ff7bef50d5e554a5988bf55f"
+        },
+        {
+          "path": "_internal/api-ms-win-crt-convert-l1-1-0.dll",
+          "size": 26696,
+          "sha256": "6faaf72ab102b12ec05d211497b06c1decee42483564c7a89e8c037bc8b4ca8f"
+        },
+        {
+          "path": "_internal/api-ms-win-crt-environment-l1-1-0.dll",
+          "size": 22560,
+          "sha256": "dc536de2bdaf0b7b6e4a1d105e4d5ff08bba44ca3338c459e08cd39b1d2ea942"
+        },
+        {
+          "path": "_internal/api-ms-win-crt-filesystem-l1-1-0.dll",
+          "size": 22576,
+          "sha256": "835180045f4d5db77e3dd16ec840f73cf1cbc164ac0c9307bdb4313325ad9af7"
+        },
+        {
+          "path": "_internal/api-ms-win-crt-heap-l1-1-0.dll",
+          "size": 22600,
+          "sha256": "657a4bbae9a85a8baf5507e5d8ca1a2bc364c6882d0f099db536c4d7d4d9972e"
+        },
+        {
+          "path": "_internal/api-ms-win-crt-locale-l1-1-0.dll",
+          "size": 22584,
+          "sha256": "b99313b71a55491f969f59e817ea0078ede850ccacd5ed09e2d3f9e5e202f0cc"
+        },
+        {
+          "path": "_internal/api-ms-win-crt-math-l1-1-0.dll",
+          "size": 30744,
+          "sha256": "503481e616cc311ec4e7e7a18a66e830eb8b85251346b3682a5e7d0fe06c2901"
+        },
+        {
+          "path": "_internal/api-ms-win-crt-process-l1-1-0.dll",
+          "size": 22560,
+          "sha256": "4abbdd1af47007531e2a35cf8d8d3cddc2486a80c5000ea7492c328669ae137b"
+        },
+        {
+          "path": "_internal/api-ms-win-crt-runtime-l1-1-0.dll",
+          "size": 26664,
+          "sha256": "17440c498fa3fdd172a740c940eb69986bf33b69ce47503e07fdfbd471925dcc"
+        },
+        {
+          "path": "_internal/api-ms-win-crt-stdio-l1-1-0.dll",
+          "size": 26680,
+          "sha256": "5a1927dc46710de4d1c67ab31a37df4d2d4df0cb3a63790e9274ce9c870aef0f"
+        },
+        {
+          "path": "_internal/api-ms-win-crt-string-l1-1-0.dll",
+          "size": 26680,
+          "sha256": "4e966dcb370af67166b185eba7a87157ef9d2d6c1b032b085956d7121b73e8b9"
+        },
+        {
+          "path": "_internal/api-ms-win-crt-time-l1-1-0.dll",
+          "size": 22600,
+          "sha256": "41cda46876cff56bfde73494654f0761f0f7d040265b2fdfcd81b6096e2302c5"
+        },
+        {
+          "path": "_internal/api-ms-win-crt-utility-l1-1-0.dll",
+          "size": 22600,
+          "sha256": "d5726aeac28ed53226f118058e96df1d4a3d3f61b951eeadad795c383e62ed93"
+        },
+        {
+          "path": "_internal/base_library.zip",
+          "size": 1443565,
+          "sha256": "3aaafcf78fe9779ca084fd3f68ab0b825ffcae60efbad826d3d8f2a2d50c5f85"
+        },
+        {
+          "path": "_internal/clr_loader/ffi/dlls/amd64/ClrLoader.dll",
+          "size": 10752,
+          "sha256": "07f62bcb1b70320f221ffb2cfc5ce6133815195f3e7cdb8d833222506188c2ac"
+        },
+        {
+          "path": "_internal/clr_loader/ffi/dlls/x86/ClrLoader.dll",
+          "size": 10752,
+          "sha256": "3128381d133f4ff746add70100cfef713ce2d78f2b12c02ec24ec453c5dfab0d"
+        },
+        {
+          "path": "_internal/cryptography/hazmat/bindings/_rust.pyd",
+          "size": 9897472,
+          "sha256": "1d4332a447cab13dec8e3a533ad579e0e562b79e40822c931f33769758fc7156"
+        },
+        {
+          "path": "_internal/cryptography-50.0.2.dist-info/INSTALLER",
+          "size": 4,
+          "sha256": "ceebae7b8927a3227e5303cf5e0f1f7b34bb542ad7250ac03fbcde36ec2f1508"
+        },
+        {
+          "path": "_internal/cryptography-50.0.2.dist-info/licenses/LICENSE",
+          "size": 197,
+          "sha256": "3e0c7c091a948b82533ba98fd7cbb40432d6f1a9acbf85f5922d2f99a93ae6bb"
+        },
+        {
+          "path": "_internal/cryptography-50.0.2.dist-info/licenses/LICENSE.APACHE",
+          "size": 11360,
+          "sha256": "aac73b3148f6d1d7111dbca32099f68d26c644c6813ae1e4f05f6579aa2663fe"
+        },
+        {
+          "path": "_internal/cryptography-50.0.2.dist-info/licenses/LICENSE.BSD",
+          "size": 1532,
+          "sha256": "602c4c7482de6479dd2e9793cda275e5e63d773dacd1eca689232ab7008fb4fb"
+        },
+        {
+          "path": "_internal/cryptography-50.0.2.dist-info/METADATA",
+          "size": 4394,
+          "sha256": "047cfc71226409de4318b360aef15c63a2adf609731e3dcf7fe932f14ea042ee"
+        },
+        {
+          "path": "_internal/cryptography-50.0.2.dist-info/RECORD",
+          "size": 17865,
+          "sha256": "60f77b6269f36bc6334b983898293d42729c02df7bcab172f6be238cc0f3ecdd"
+        },
+        {
+          "path": "_internal/cryptography-50.0.2.dist-info/sboms/cryptography-rust.cyclonedx.json",
+          "size": 45629,
+          "sha256": "246af194b4c524807c5aaffd2b7ff86c2c9bee3eb3fceeac987709ad76e4e7ef"
+        },
+        {
+          "path": "_internal/cryptography-50.0.2.dist-info/sboms/sbom.json",
+          "size": 1223,
+          "sha256": "5b5eea08dd952a16eef188f7a85ad439a4409efa0e2bce9ca339a4de9c8db3f0"
+        },
+        {
+          "path": "_internal/cryptography-50.0.2.dist-info/WHEEL",
+          "size": 96,
+          "sha256": "9efe56059dbb731c438c822ac4132a2b670e174db90f09059aa246a8bdd2a575"
+        },
+        {
+          "path": "_internal/libcrypto-3.dll",
+          "size": 5191960,
+          "sha256": "05fe080eab7fc535c51e10c1bd76a2f3e6217f9c91a25034774588881c3f99de"
+        },
+        {
+          "path": "_internal/libffi-8.dll",
+          "size": 39696,
+          "sha256": "eff52743773eb550fcc6ce3efc37c85724502233b6b002a35496d828bd7b280a"
+        },
+        {
+          "path": "_internal/libssl-3.dll",
+          "size": 787224,
+          "sha256": "2e9fbcd8f7fdc13a5179533239811456554f2b3aa2fb10e1b17be0df81c79006"
+        },
+        {
+          "path": "_internal/markupsafe/_speedups.cp311-win_amd64.pyd",
+          "size": 15872,
+          "sha256": "304aa793204e1e6b2dc10af9d212a2b68bc78eb1e1309d20626c9ae05bb50cad"
+        },
+        {
+          "path": "_internal/netfx.config",
+          "size": 142,
+          "sha256": "0db5477422f5bb352db9259142a5b756a5ad58ba293743bd70ce8a0dfdbb8d36"
+        },
+        {
+          "path": "_internal/Offharbour.ico",
+          "size": 96712,
+          "sha256": "f7160b50943e8c471a04dd124c06b24ffe1c683f70ff24ce431894fad016866e"
+        },
+        {
+          "path": "_internal/plugins/offharbour_deploy/__pycache__/launch_prepare.cpython-311.pyc",
+          "size": 20353,
+          "sha256": "ac10a6887a560466789025bb618690c71ebe6f2ef8dba835633760a56cc44f90"
+        },
+        {
+          "path": "_internal/plugins/offharbour_deploy/__pycache__/plugin.cpython-311.pyc",
+          "size": 29418,
+          "sha256": "ab87e29a997aa849d7eef9833d1f73998ed57dceab32e8e1929cddd142b2f3eb"
+        },
+        {
+          "path": "_internal/plugins/offharbour_deploy/launch_prepare.py",
+          "size": 11368,
+          "sha256": "873ae3f9fb6f1519b5b9b07134bce85abd32802f8575c613908cb5e2e5f46740"
+        },
+        {
+          "path": "_internal/plugins/offharbour_deploy/plugin.json",
+          "size": 1234,
+          "sha256": "98f61154aa9e4f0fac9a49715dacb12950bcf1b5f0682b703f66bddf78b69056"
+        },
+        {
+          "path": "_internal/plugins/offharbour_deploy/plugin.py",
+          "size": 19462,
+          "sha256": "0c29fc40461d72864a9bf4365ee5eda82a85b4b73fa93cd0deb679610be3f2e2"
+        },
+        {
+          "path": "_internal/psutil/_psutil_windows.pyd",
+          "size": 70656,
+          "sha256": "0035450801bd7d938e9e146c5ec28e619cb5a5f4a18cdc53ac7e9734c7f94f78"
+        },
+        {
+          "path": "_internal/pyexpat.pyd",
+          "size": 199448,
+          "sha256": "c7c7564f7f874fb660a46384980a2cf28bc3e245ca83628a197ccf861eab5560"
+        },
+        {
+          "path": "_internal/python3.dll",
+          "size": 67352,
+          "sha256": "db84bc052cfb121fe4db36242ba5f1d2c031b600ef5d8d752cf25b7c02b6bac6"
+        },
+        {
+          "path": "_internal/python311.dll",
+          "size": 5800216,
+          "sha256": "0817a2a657a24c0d5fbb60df56960f42fc66b3039d522ec952dab83e2d869364"
+        },
+        {
+          "path": "_internal/pythonnet/__init__.py",
+          "size": 5195,
+          "sha256": "5ed9653c8ffc337c0e18020fde827f9deb1f3c56380ad8fc5aac82181e2927a7"
+        },
+        {
+          "path": "_internal/pythonnet/_pyinstaller/__init__.py",
+          "size": 71,
+          "sha256": "9e89494ac60924882e6a0130f84215d1a508315231bcd320e033ccd574b2ca0f"
+        },
+        {
+          "path": "_internal/pythonnet/_pyinstaller/hook-clr.py",
+          "size": 319,
+          "sha256": "96ed006cb18e5f2b3272fc1fa3ccb4f21891cbf7ab6248d2cb0ab0b2e6307186"
+        },
+        {
+          "path": "_internal/pythonnet/runtime/Python.Runtime.deps.json",
+          "size": 5984,
+          "sha256": "1df8757c717cda3d84ba1059d6c0c8d728a64013afcb2564f0edb5fe4582053f"
+        },
+        {
+          "path": "_internal/pythonnet/runtime/Python.Runtime.dll",
+          "size": 451584,
+          "sha256": "2ebd4492e28442ef1f1af587afe5b3a090c2ebfa220758ded4f1450f2a27f13a"
+        },
+        {
+          "path": "_internal/pythonnet/runtime/Python.Runtime.xml",
+          "size": 189214,
+          "sha256": "e4f896b8c692f79c55a766c4269c74d0bb2149a7fcef327c4eaf9faff8d28677"
+        },
+        {
+          "path": "_internal/pythonnet-3.2.1.dist-info/entry_points.txt",
+          "size": 65,
+          "sha256": "2c9aa7730043d17f758fe0f5f136e38404a7d5b30f851d36ef71d804e0ce5a61"
+        },
+        {
+          "path": "_internal/pythonnet-3.2.1.dist-info/INSTALLER",
+          "size": 4,
+          "sha256": "ceebae7b8927a3227e5303cf5e0f1f7b34bb542ad7250ac03fbcde36ec2f1508"
+        },
+        {
+          "path": "_internal/pythonnet-3.2.1.dist-info/licenses/AUTHORS.md",
+          "size": 5096,
+          "sha256": "65a13631f078bed51e9a4033dea257e57a7f23097f3003b1ce1ba1c8a9136c93"
+        },
+        {
+          "path": "_internal/pythonnet-3.2.1.dist-info/licenses/LICENSE",
+          "size": 1104,
+          "sha256": "e1dc3a6ff017a6800dc27a7220500f512b95fbcd996d38ebbbff85c693245369"
+        },
+        {
+          "path": "_internal/pythonnet-3.2.1.dist-info/METADATA",
+          "size": 6507,
+          "sha256": "2bf043c02e68e1fa3b8d55469ef42ab0c4cc180e374fe4322ace1848da3e0f62"
+        },
+        {
+          "path": "_internal/pythonnet-3.2.1.dist-info/RECORD",
+          "size": 1527,
+          "sha256": "50acff8552fb9dab07aec3fdc3fc86a110cf4e52dc184b8eebd7f0e52ee4ac2f"
+        },
+        {
+          "path": "_internal/pythonnet-3.2.1.dist-info/top_level.txt",
+          "size": 14,
+          "sha256": "b7f71618074ca7097b60eefddfe68dc4da481144213837a08d15175ddd5a95f0"
+        },
+        {
+          "path": "_internal/pythonnet-3.2.1.dist-info/WHEEL",
+          "size": 173,
+          "sha256": "58e5768e1686c667bf169df1ee66729038bf22586f1813fa72abbb89bf09e27a"
+        },
+        {
+          "path": "_internal/pywebview-6.2.1.dist-info/entry_points.txt",
+          "size": 64,
+          "sha256": "f4b0b8e4f0af704f8a11ff469c43a04689bf75e2ec0b1a215163ac5dfe34287f"
+        },
+        {
+          "path": "_internal/pywebview-6.2.1.dist-info/INSTALLER",
+          "size": 4,
+          "sha256": "ceebae7b8927a3227e5303cf5e0f1f7b34bb542ad7250ac03fbcde36ec2f1508"
+        },
+        {
+          "path": "_internal/pywebview-6.2.1.dist-info/licenses/LICENSE",
+          "size": 1518,
+          "sha256": "4a988dd3598832cd3653de20dc33cb677d0fb53ab5551c879ca31280ae653675"
+        },
+        {
+          "path": "_internal/pywebview-6.2.1.dist-info/METADATA",
+          "size": 4937,
+          "sha256": "8e7f87b5e50b992bc44d9f1dc03fb5218f0b6da5d6c4b9f21f93916bf44569c7"
+        },
+        {
+          "path": "_internal/pywebview-6.2.1.dist-info/RECORD",
+          "size": 8531,
+          "sha256": "7c3fee2119776558717481319e825f73a63f24ce17c3e9792dc179353f21965b"
+        },
+        {
+          "path": "_internal/pywebview-6.2.1.dist-info/REQUESTED",
+          "size": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "_internal/pywebview-6.2.1.dist-info/top_level.txt",
+          "size": 8,
+          "sha256": "7794a9695d720645a4ded6abf95ac4397f9b04cf635cf955755369379150af10"
+        },
+        {
+          "path": "_internal/pywebview-6.2.1.dist-info/WHEEL",
+          "size": 91,
+          "sha256": "69e6228a0d35958183cc1812f07c565ce837b95eb51bd8a33acba9fa4f68d6c9"
+        },
+        {
+          "path": "_internal/schema/plugin.schema.json",
+          "size": 2400,
+          "sha256": "eaeabb57b5df302607b57580b2cf2714d4a15db010f7aec5e7162c54dfb5eb86"
+        },
+        {
+          "path": "_internal/select.pyd",
+          "size": 30488,
+          "sha256": "bae0974390945520eb99ab32486c6a964691f8f4a028ac408d98fa8fb0db7d90"
+        },
+        {
+          "path": "_internal/setuptools/_vendor/importlib_metadata-8.7.1.dist-info/INSTALLER",
+          "size": 2,
+          "sha256": "e6184ce10e266134fdcfa401e8f1a95005bcd4f18d16b62b757323e2833fe9a9"
+        },
+        {
+          "path": "_internal/setuptools/_vendor/importlib_metadata-8.7.1.dist-info/licenses/LICENSE",
+          "size": 10278,
+          "sha256": "458502e12d97bbf64438606a20044aa85eb05fb0a8a807bb35dbec253fd1fc04"
+        },
+        {
+          "path": "_internal/setuptools/_vendor/importlib_metadata-8.7.1.dist-info/METADATA",
+          "size": 4670,
+          "sha256": "a3e38b9ee4326289d4864704f30e299ee769e2309ce9f4a75f0de1a50ad0a356"
+        },
+        {
+          "path": "_internal/setuptools/_vendor/importlib_metadata-8.7.1.dist-info/RECORD",
+          "size": 1868,
+          "sha256": "52a6b8ee0de15cf7fd99625f43b97cd2e3942ac86f16054ea90de48e66f29355"
+        },
+        {
+          "path": "_internal/setuptools/_vendor/importlib_metadata-8.7.1.dist-info/REQUESTED",
+          "size": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "_internal/setuptools/_vendor/importlib_metadata-8.7.1.dist-info/top_level.txt",
+          "size": 19,
+          "sha256": "08eddf0fdcb29403625e4acca38a872d5fe6a972f6b02e4914a82dd725804fe0"
+        },
+        {
+          "path": "_internal/setuptools/_vendor/importlib_metadata-8.7.1.dist-info/WHEEL",
+          "size": 91,
+          "sha256": "ff309ddcdd65ebd02bc724dbf2bcc4a0ff53a5b61792a44548d383e4ebb19d3b"
+        },
+        {
+          "path": "_internal/setuptools/_vendor/jaraco/text/Lorem ipsum.txt",
+          "size": 1335,
+          "sha256": "37fedcffbf73c4eb9f058f47677cb33203a436ff9390e4d38a8e01c9dad28e0b"
+        },
+        {
+          "path": "_internal/tools/video/ffmpeg.exe",
+          "size": 87638016,
+          "sha256": "2ce797a0f88d7f067180338fb227f7b1928ea727bd9a4d7a1d022f7c52af71a3"
+        },
+        {
+          "path": "_internal/tools/video/SHA2-256SUMS",
+          "size": 1595,
+          "sha256": "40cbeef6bd7c0377479fe87e41add10488a511a1001519b7d4ba2ff67fba618c"
+        },
+        {
+          "path": "_internal/tools/video/THIRD_PARTY.md",
+          "size": 1150,
+          "sha256": "56c61cf661a994bc1995a61bb11fd6bad71c7b51b260c42621124992e0bf0e2c"
+        },
+        {
+          "path": "_internal/tools/video/yt-dlp.exe",
+          "size": 23627865,
+          "sha256": "622ed48023cac1daa52a3bf3a6ac38f03514de214b5f0fa069389fd0f6d17e5c"
+        },
+        {
+          "path": "_internal/ucrtbase.dll",
+          "size": 1124408,
+          "sha256": "f757689ad00984913939922d694df04032d09f2f4e543d90d7a977e7313b5fd4"
+        },
+        {
+          "path": "_internal/ui/assets/background.jpg",
+          "size": 235540,
+          "sha256": "d16cf8aa44aae9edeee2cffdbfbbb64b9fe51e666603f64aa04d9bd029e110ad"
+        },
+        {
+          "path": "_internal/ui/index.html",
+          "size": 56504,
+          "sha256": "219cf00c781fd115e47fd8ae9a0d30a4cfbe6c18ede965bd81cc70623d3e1ae6"
+        },
+        {
+          "path": "_internal/ui/video.css",
+          "size": 2509,
+          "sha256": "56b2657e0fea53ca55d8b4206110ca5b7322541078596dc3095d99a1d45365ac"
+        },
+        {
+          "path": "_internal/ui/video.js",
+          "size": 18198,
+          "sha256": "9d15672ce0820b1cb98520c2060be45e3b02ec1aabd19f56f371fa4f9c8b2d27"
+        },
+        {
+          "path": "_internal/unicodedata.pyd",
+          "size": 1140504,
+          "sha256": "37c68617fa02a2cadced17ef724e2d450ef12a8a37215da789a4679fde1c5c02"
+        },
+        {
+          "path": "_internal/VCRUNTIME140.dll",
+          "size": 119192,
+          "sha256": "4d292623516f65c80482081e62d5dadb759dc16e851de5db24c3cbb57b87db83"
+        },
+        {
+          "path": "_internal/webview/__init__.py",
+          "size": 16979,
+          "sha256": "53a631a579ce342fb45efbe4ef024b28deabb34f061bcf058fd818ce27aa7e80"
+        },
+        {
+          "path": "_internal/webview/__pyinstaller/__init__.py",
+          "size": 72,
+          "sha256": "f9ce19a3c9d018a026f3073f2c3b1cc4cb4aef3aff6216704670bd08caee5011"
+        },
+        {
+          "path": "_internal/webview/__pyinstaller/hook-webview.py",
+          "size": 295,
+          "sha256": "d231eec5173e6327b138d17e27d4d61333c88a5b51de29144d4c1c8b916637ba"
+        },
+        {
+          "path": "_internal/webview/_version.py",
+          "size": 520,
+          "sha256": "41462c31d385085b195788f1583cff83d60dbdb0a928210a41a9f301f63fc039"
+        },
+        {
+          "path": "_internal/webview/dom/__init__.py",
+          "size": 1162,
+          "sha256": "515e69981ea8ba2efea32d473a9f9061854501475c18c33d863501aca99e6fb5"
+        },
+        {
+          "path": "_internal/webview/dom/classlist.py",
+          "size": 1495,
+          "sha256": "d44075bd70b819fd3de1fbbccbe0cd66a1b02f6615fb7c6dca682dc9ce73c814"
+        },
+        {
+          "path": "_internal/webview/dom/dom.py",
+          "size": 2628,
+          "sha256": "9eb42c3fcf53d958a138cfda2f0950310f1d81528ebcb70dd6bf9024e4865b26"
+        },
+        {
+          "path": "_internal/webview/dom/element.py",
+          "size": 15292,
+          "sha256": "b131a7e777187a057eb79f3950aede5dec6303aee213b9cc7f58465717621837"
+        },
+        {
+          "path": "_internal/webview/dom/event.py",
+          "size": 1089,
+          "sha256": "d10e8bf78b1ec61bc09f4f2e0dedbeb3ef0af320bd6277e32df2d0d9bade8b03"
+        },
+        {
+          "path": "_internal/webview/dom/propsdict.py",
+          "size": 6178,
+          "sha256": "0e70dd71a9d69e0cd9a4d5c9c25e65ce14eed66b849368cc9c3fe4409d54e4ce"
+        },
+        {
+          "path": "_internal/webview/errors.py",
+          "size": 93,
+          "sha256": "b319289c54650e4fe92313f798837858c567ddee39bc0cef49056ca528acc11f"
+        },
+        {
+          "path": "_internal/webview/event.py",
+          "size": 2462,
+          "sha256": "8af7dc603131e0ab3605ceb9d4545b749e052e0eb5ae9131a50b380e61f8babc"
+        },
+        {
+          "path": "_internal/webview/guilib.py",
+          "size": 3823,
+          "sha256": "ac780f92dae8761dd77c4d30306b2d899b7596e6b16875a9d280c7ec17f82ff0"
+        },
+        {
+          "path": "_internal/webview/http.py",
+          "size": 8192,
+          "sha256": "e2c1ba12e560b95918536991ec08ba4f468012527f396c435da27e8b5b902b28"
+        },
+        {
+          "path": "_internal/webview/js/api.js",
+          "size": 8612,
+          "sha256": "cb68b8bed427fa356aea26376e497552f55d91329c093c026a65230d074e2b27"
+        },
+        {
+          "path": "_internal/webview/js/customize.js",
+          "size": 4443,
+          "sha256": "ed14d0b594266dfe3834cc8565b44a8157420432aeef4f733ab505bd6ed89b8a"
+        },
+        {
+          "path": "_internal/webview/js/finish.js",
+          "size": 357,
+          "sha256": "751443083dd1d2b2ef4142692f25bc4f6e04f8de4d82c455c73473700f00c8cb"
+        },
+        {
+          "path": "_internal/webview/js/lib/dom_json.js",
+          "size": 26097,
+          "sha256": "70fae2a8a8ebc790dc616aa7976074cedd802275c173c90ad4bf3bd14163f9c4"
+        },
+        {
+          "path": "_internal/webview/js/lib/polyfill.js",
+          "size": 27434,
+          "sha256": "481a08f5337a770acf49b38c2f58dd0c95f92bf9dbd92bf82b596836ea343ab5"
+        },
+        {
+          "path": "_internal/webview/js/state.js",
+          "size": 1828,
+          "sha256": "68ee87ec01563cbcab77a57704a32f19b47436c9d5e254bfba9675a51c132075"
+        },
+        {
+          "path": "_internal/webview/lib/Microsoft.Web.WebView2.Core.dll",
+          "size": 649800,
+          "sha256": "8219a3135436c147f8eb02fb831e99596103eebc18b6d7b794ca93f4c67018a2"
+        },
+        {
+          "path": "_internal/webview/lib/Microsoft.Web.WebView2.WinForms.dll",
+          "size": 39016,
+          "sha256": "c48f8d729dc531288d2c53a6241effe7922ed1b947850b2442008a945c098c48"
+        },
+        {
+          "path": "_internal/webview/lib/pywebview-android.jar",
+          "size": 14309,
+          "sha256": "3f9d3eeeda09ce58badbd742a981a463c067c339c8b4e70b404c00ebb4ec73a3"
+        },
+        {
+          "path": "_internal/webview/lib/runtimes/win-arm64/native/WebView2Loader.dll",
+          "size": 147016,
+          "sha256": "0937030efc718f3da77c5e0978fb5046e381d0bb7b01acaad31a535a1b588a33"
+        },
+        {
+          "path": "_internal/webview/lib/runtimes/win-x64/native/WebView2Loader.dll",
+          "size": 161864,
+          "sha256": "eb5335edeaa6f2122c044e82aab2351dc8c9b4e0fe5e578c71922fb61be285e7"
+        },
+        {
+          "path": "_internal/webview/lib/runtimes/win-x86/native/WebView2Loader.dll",
+          "size": 121928,
+          "sha256": "04814b2c59314c6452d61b821a4a3a5c5f8e8577b55b985f6a7a4b59f8907ec5"
+        },
+        {
+          "path": "_internal/webview/lib/WebBrowserInterop.x64.dll",
+          "size": 7168,
+          "sha256": "f6a646470f0e1058224a52e8e2e217501dca46939b30bfc9a5dd4dcdd43f088d"
+        },
+        {
+          "path": "_internal/webview/lib/WebBrowserInterop.x86.dll",
+          "size": 7168,
+          "sha256": "4e527297fbea7c5a0419f3a6af307c2681787beb0bf0ef3fea849a7fd85a08dc"
+        },
+        {
+          "path": "_internal/webview/localization.py",
+          "size": 926,
+          "sha256": "310feaf4c4a0a99c72eae4c992e9745990ee24400169e1bc8a6b8ffd93ea96be"
+        },
+        {
+          "path": "_internal/webview/menu.py",
+          "size": 721,
+          "sha256": "a37d9a6b24c84d9df989c113d8f4516203c1eba5f5f885ff6dd1c602186879e0"
+        },
+        {
+          "path": "_internal/webview/models.py",
+          "size": 568,
+          "sha256": "1edc757df94f4cfc5902e93b7a6c1ba9c161747ab46334d747e9af484a5beaf5"
+        },
+        {
+          "path": "_internal/webview/platforms/__init__.py",
+          "size": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "_internal/webview/platforms/android/__init__.py",
+          "size": 18631,
+          "sha256": "e12c5ce7e96ee78bc5c6a81e5beae80a7bc74e2b99c8f18df06b98447ea22766"
+        },
+        {
+          "path": "_internal/webview/platforms/android/app.py",
+          "size": 2352,
+          "sha256": "29bf3fa9be26b206e57b33c9c253ab88d4ece7ef398d7bb7f4ebc227b8a39607"
+        },
+        {
+          "path": "_internal/webview/platforms/android/base.py",
+          "size": 1789,
+          "sha256": "bcd3f7db74594f98e62e384871b365c806f745b6df0c44171ff752013274da38"
+        },
+        {
+          "path": "_internal/webview/platforms/android/event.py",
+          "size": 2840,
+          "sha256": "433969d3942f19f10cb73d467584e57bc87e01f61f7311a6c7bd6ec9adfee203"
+        },
+        {
+          "path": "_internal/webview/platforms/android/jclass/__init__.py",
+          "size": 989,
+          "sha256": "ade3d200e0b23ce260a43b1208ce2b00eaf4d0d1d4834a042dad16100ed61c92"
+        },
+        {
+          "path": "_internal/webview/platforms/android/jclass/app.py",
+          "size": 11819,
+          "sha256": "003403da223832fc31ab44ccf1b22cdcbb4301a71fe3279683d78068181d4df1"
+        },
+        {
+          "path": "_internal/webview/platforms/android/jclass/content.py",
+          "size": 901,
+          "sha256": "e416b0d4ed6f8e318516679ad927da7a01517674b4080ffd4e2d24f39e09ab26"
+        },
+        {
+          "path": "_internal/webview/platforms/android/jclass/net.py",
+          "size": 1140,
+          "sha256": "0711d68118e2deb19a7bc746816bdf7dfb0d71189a199d2da748c3948d4acec4"
+        },
+        {
+          "path": "_internal/webview/platforms/android/jclass/os.py",
+          "size": 976,
+          "sha256": "124a6342d24a38b7de7a6aca39d0bb741108e4e2f8c3652de1cb504d0a358547"
+        },
+        {
+          "path": "_internal/webview/platforms/android/jclass/view.py",
+          "size": 3822,
+          "sha256": "fb02c0d3b2dc041132cf31cfe1f1ead52b1f0bcab5fc82726eaf8e8c375e3ef2"
+        },
+        {
+          "path": "_internal/webview/platforms/android/jclass/webkit.py",
+          "size": 18777,
+          "sha256": "a7ee2c6d997d49a8ec90eb2af8dfe6f48c5718a444494ca4eb3f732166e2a662"
+        },
+        {
+          "path": "_internal/webview/platforms/android/jinterface/__init__.py",
+          "size": 510,
+          "sha256": "f564b500241ac452ea6383c394d639e44dca59adc2e7904d75e2babedccfcc9a"
+        },
+        {
+          "path": "_internal/webview/platforms/android/jinterface/pywebview.py",
+          "size": 3598,
+          "sha256": "cc6d34094efd7e161b8879c96f88dbaffb182b76df69a0bf454ab2748135a831"
+        },
+        {
+          "path": "_internal/webview/platforms/android/jinterface/view.py",
+          "size": 1793,
+          "sha256": "822bb2ea730f4cffb3b0e09795e9a0e2ed03d9eb47e41642501752865c34d631"
+        },
+        {
+          "path": "_internal/webview/platforms/android/jinterface/webkit.py",
+          "size": 2434,
+          "sha256": "58301b16344cfa9126c204bbde84a20d1ad25710b62becf59a6b20ac5dcb7e9e"
+        },
+        {
+          "path": "_internal/webview/platforms/cef.py",
+          "size": 10786,
+          "sha256": "a9ea3e5e3f597d645d3e237dd43a6d553845160e86b26e3524fe212bd3ee56e4"
+        },
+        {
+          "path": "_internal/webview/platforms/cocoa.py",
+          "size": 61743,
+          "sha256": "27a5e95be0816f0bba7bed910eeda11b92de4598419a275f9346023e24ba27af"
+        },
+        {
+          "path": "_internal/webview/platforms/edgechromium.py",
+          "size": 14174,
+          "sha256": "f3f9168ecb39f7447566112fd14c5ec55830eddf02053eafef0d86fac509a3a4"
+        },
+        {
+          "path": "_internal/webview/platforms/gtk.py",
+          "size": 35877,
+          "sha256": "27803c780847139cb6230aae16ef2b9eed3f7944ca863f6a3f9751aa53ee648f"
+        },
+        {
+          "path": "_internal/webview/platforms/mshtml.py",
+          "size": 8989,
+          "sha256": "27ee660d6485d75245e65e7f0be5b631b11d593023d40500a3b991eff44b5328"
+        },
+        {
+          "path": "_internal/webview/platforms/qt.py",
+          "size": 39176,
+          "sha256": "0d78b132be416e9df3c562645e958d1be83e11e4518a19a861a2c573d4b0b61c"
+        },
+        {
+          "path": "_internal/webview/platforms/win32.py",
+          "size": 2932,
+          "sha256": "c24de9c92278c9d4e48e13045d47225b6d3d6629b0898f2530883a74a5e522e2"
+        },
+        {
+          "path": "_internal/webview/platforms/winforms.py",
+          "size": 37327,
+          "sha256": "e3962a59e74532d9266f08d1efb086519877b2d322ea83900036f59794db4b4d"
+        },
+        {
+          "path": "_internal/webview/py.typed",
+          "size": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "_internal/webview/screen.py",
+          "size": 1228,
+          "sha256": "a6920538487256b022e726ebe87902cf60d6aa0c1471cc4bd9c979f8b6892479"
+        },
+        {
+          "path": "_internal/webview/state.py",
+          "size": 4347,
+          "sha256": "79a47b4b6ec17c8ea3c377c3c6d3600c04227208bb737c0fa839cfbe087b862d"
+        },
+        {
+          "path": "_internal/webview/util.py",
+          "size": 17225,
+          "sha256": "a652bd05bfb9a7a9521e8ab52f10425161fa6a84077a92ca5dcd255359b836a4"
+        },
+        {
+          "path": "_internal/webview/window.py",
+          "size": 19106,
+          "sha256": "00de0b2155308a29e0af42d3e5c40221cd1ea1fb30d2be55a408ab1b314d5b03"
+        },
+        {
+          "path": "Offharbour.exe",
+          "size": 6458295,
+          "sha256": "865d6d1112ffcb6799b6cb517bd780833193b9bdbac6cbdd0b7d80bbfd769e0f"
+        },
+        {
+          "path": "Offharbour.exe.config",
+          "size": 142,
+          "sha256": "0db5477422f5bb352db9259142a5b756a5ad58ba293743bd70ce8a0dfdbb8d36"
+        }
+      ],
+      "notes": ""
+    }
+  ]
+}
