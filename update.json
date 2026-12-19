@@ -2,7 +2,7 @@
   "schema": 2,
   "component": "launcher",
   "channel": "stable",
-  "version": "1.4.3",
+  "version": "1.4.3.1",
   "minLauncher": "1.0.0",
   "files": [],
   "notes": "",
@@ -10,13 +10,13 @@
     {
       "kind": "launcher",
       "id": "offharbour",
-      "version": "1.4.3",
+      "version": "1.4.3.1",
       "min_bundle": "0.5.0",
       "max_bundle": null,
       "artifact": {
-        "url": "https://github.com/Landiesama/offharbour-launcher/releases/download/v1.4.3/Offharbour-launcher-1.4.3.zip",
-        "size": 72788810,
-        "sha256": "21f2d14a040b149776c57e60b793aac446937d0a3bf0e9aaab114de3835e1503"
+        "url": "https://github.com/Landiesama/offharbour-launcher/releases/download/v1.4.3.1/Offharbour-launcher-1.4.3.1.zip",
+        "size": 72788935,
+        "sha256": "742e530ed4a0356a73c0f66d02489b6084a642eb435ff3382ebc5bf6f0caa3c8"
       },
       "files": [
         {
@@ -287,7 +287,7 @@
         {
           "path": "_internal/base_library.zip",
           "size": 1443565,
-          "sha256": "f4e2d73ae528be76e6637c7dcdf0d20775433435495744c083d68e62a8f242fd"
+          "sha256": "6ac4fe7f8a833943b9c4f3c44f604763cc7e372b9e46014ccf768905949c9163"
         },
         {
           "path": "_internal/clr_loader/ffi/dlls/amd64/ClrLoader.dll",
@@ -396,8 +396,8 @@
         },
         {
           "path": "_internal/plugins/offharbour_deploy/plugin.json",
-          "size": 1413,
-          "sha256": "aedb730c98e6b05ada75f3fc80e9f00be4d86fc9a710f078d1d408b0a482b541"
+          "size": 1415,
+          "sha256": "dc552c69aacd0bd6c71f4f27eb0b58fa8748ea536bd55fd3fca9acd2ca95ede0"
         },
         {
           "path": "_internal/plugins/offharbour_deploy/plugin.py",
@@ -941,8 +941,8 @@
         },
         {
           "path": "Offharbour.exe",
-          "size": 6465728,
-          "sha256": "41e7be5a5ba9ab9fa821cfdb6afa65171981cf4d353caa59da122a4c287c3ebe"
+          "size": 6465737,
+          "sha256": "1e39978dbfa7bc75ad2da07bf2adb40a66f071639fb89108a4082e9a0ff6b09c"
         },
         {
           "path": "Offharbour.exe.config",
