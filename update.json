@@ -2,21 +2,21 @@
   "schema": 2,
   "component": "launcher",
   "channel": "stable",
-  "version": "1.4.3.1",
+  "version": "1.5.0",
   "minLauncher": "1.0.0",
   "files": [],
-  "notes": "",
+  "notes": "Offharbour 1.5.0 launcher with runtime update support. Offharbour 0.6.0 Alpha Test requires launcher 1.5.0 or newer.",
   "components": [
     {
       "kind": "launcher",
       "id": "offharbour",
-      "version": "1.4.3.1",
+      "version": "1.5.0",
       "min_bundle": "0.5.0",
       "max_bundle": null,
       "artifact": {
-        "url": "https://github.com/Landiesama/offharbour-launcher/releases/download/v1.4.3.1/Offharbour-launcher-1.4.3.1.zip",
-        "size": 72788935,
-        "sha256": "742e530ed4a0356a73c0f66d02489b6084a642eb435ff3382ebc5bf6f0caa3c8"
+        "url": "https://github.com/Landiesama/offharbour-launcher/releases/download/v1.5.0/Offharbour-launcher-1.5.0.zip",
+        "size": 92657399,
+        "sha256": "1c87ffdc58b877186aa4de44d0c8ac9e63a42845f5d885a0a604b774b4bcd4b9"
       },
       "files": [
         {
@@ -255,6 +255,11 @@
           "sha256": "503481e616cc311ec4e7e7a18a66e830eb8b85251346b3682a5e7d0fe06c2901"
         },
         {
+          "path": "_internal/api-ms-win-crt-private-l1-1-0.dll",
+          "size": 75848,
+          "sha256": "7e9b304f0a25a5206d30b33bd1215251f530b759668f72e75837cca278514d31"
+        },
+        {
           "path": "_internal/api-ms-win-crt-process-l1-1-0.dll",
           "size": 22560,
           "sha256": "4abbdd1af47007531e2a35cf8d8d3cddc2486a80c5000ea7492c328669ae137b"
@@ -287,7 +292,187 @@
         {
           "path": "_internal/base_library.zip",
           "size": 1443565,
-          "sha256": "6ac4fe7f8a833943b9c4f3c44f604763cc7e372b9e46014ccf768905949c9163"
+          "sha256": "aad02f108a03948f19b77979467ae9cce0f5ed93e585cd173656cb7006a7e110"
+        },
+        {
+          "path": "_internal/chardet/_kernel.cp311-win_amd64.pyd",
+          "size": 138240,
+          "sha256": "89b700b4cca7c057a45f34c63ab59544d9829b346b2342e4938f4fcb4d56a306"
+        },
+        {
+          "path": "_internal/chardet/models/_format.cp311-win_amd64.pyd",
+          "size": 10752,
+          "sha256": "c5b728c2d08166460000114e170108e93043aac74ad71ac75e72a42474344691"
+        },
+        {
+          "path": "_internal/chardet/models/_format__mypyc.cp311-win_amd64.pyd",
+          "size": 87552,
+          "sha256": "935e19d54c7d4d62406af525ff4b8bd6939431c55ebdb04a9584b1bd4454913f"
+        },
+        {
+          "path": "_internal/chardet/models/confusion.bin",
+          "size": 8214,
+          "sha256": "1c853cd04b400bd2d3772fcaddc4466b32d32db703a7aa415df5a20810bf9ecb"
+        },
+        {
+          "path": "_internal/chardet/models/idf.bin",
+          "size": 65536,
+          "sha256": "37c51eea179643870b8ff5e441655ee8f21c68d4d94618df3371055d16c12f3d"
+        },
+        {
+          "path": "_internal/chardet/models/langnorm.bin",
+          "size": 2860,
+          "sha256": "0d633eb028b7f7847f9840974799b2247a9d2fc2ea66e7846bd04ab59850a417"
+        },
+        {
+          "path": "_internal/chardet/models/models.bin",
+          "size": 589357,
+          "sha256": "47371a8ad8422dc67df2f46db6e9a8e67551d6f5472d7d0c957655759e4922f0"
+        },
+        {
+          "path": "_internal/chardet/models/rowmax.bin",
+          "size": 90404,
+          "sha256": "9a966228520b7e424525cd56bd11ea41038c29e0c375545d32d82375943b3e39"
+        },
+        {
+          "path": "_internal/chardet/models/training_metadata.yaml",
+          "size": 82469,
+          "sha256": "a1781a2fbaf8123830c0223ab47be12e5207f5bf985fb2ae6dcf357e954671c2"
+        },
+        {
+          "path": "_internal/chardet/pipeline/ascii.cp311-win_amd64.pyd",
+          "size": 10752,
+          "sha256": "c497473c8271d41eaca403f3368f3a98072a2d674145905de7c74a606fb3d6cb"
+        },
+        {
+          "path": "_internal/chardet/pipeline/ascii__mypyc.cp311-win_amd64.pyd",
+          "size": 37376,
+          "sha256": "9b6ef74f0d8d4718df454ab6feb75ed99d9e8a2d1c2a11d172a9ffe734e3fe9e"
+        },
+        {
+          "path": "_internal/chardet/pipeline/confusion.cp311-win_amd64.pyd",
+          "size": 10752,
+          "sha256": "d6774ba9da32ba3716646e40f74d2a3f69cba1b6cf71aa8dce5b773390f238d2"
+        },
+        {
+          "path": "_internal/chardet/pipeline/confusion__mypyc.cp311-win_amd64.pyd",
+          "size": 122368,
+          "sha256": "172444e9ff0459999ec66b1f0917c46e9abe098ffc0c7df0298fd67c935d0db4"
+        },
+        {
+          "path": "_internal/chardet/pipeline/escape.cp311-win_amd64.pyd",
+          "size": 10752,
+          "sha256": "cb02e15e8abd94e89842f1b96d967af659c0f932f298e44c247e9943aebd6d39"
+        },
+        {
+          "path": "_internal/chardet/pipeline/escape__mypyc.cp311-win_amd64.pyd",
+          "size": 68096,
+          "sha256": "afd451482673d6cff1b057e430ee364a673582e8964097d494cb41f8dd3956f5"
+        },
+        {
+          "path": "_internal/chardet/pipeline/language.cp311-win_amd64.pyd",
+          "size": 10752,
+          "sha256": "cf6316e17938fe8875d24bfbeed660f7d60413884c8f0fb8fdbd148344d0a315"
+        },
+        {
+          "path": "_internal/chardet/pipeline/language__mypyc.cp311-win_amd64.pyd",
+          "size": 46592,
+          "sha256": "ce8fd251e56f01c86ff69279e8a335d901a667946527a0f90a4b40bd887a6a5e"
+        },
+        {
+          "path": "_internal/chardet/pipeline/magic.cp311-win_amd64.pyd",
+          "size": 10752,
+          "sha256": "6e281d0914517e883897d6dd1a3d663fee425dd836f5dcf33b0a04ccb013a3b4"
+        },
+        {
+          "path": "_internal/chardet/pipeline/magic__mypyc.cp311-win_amd64.pyd",
+          "size": 62976,
+          "sha256": "0dfbdf8d1e00ddf2c90005029ea517d4b69113c3af25c5b92ec7ce0dcbac3310"
+        },
+        {
+          "path": "_internal/chardet/pipeline/markup.cp311-win_amd64.pyd",
+          "size": 10752,
+          "sha256": "39dc3ab615e38bad22cfddbd691031a2d78bd0af2a1da4db1d28ef40f366b09a"
+        },
+        {
+          "path": "_internal/chardet/pipeline/markup__mypyc.cp311-win_amd64.pyd",
+          "size": 84992,
+          "sha256": "7d34edb7c0e927ff7712b689b0d634dc57744399306c5548673780e9d5116fa4"
+        },
+        {
+          "path": "_internal/chardet/pipeline/orchestrator.cp311-win_amd64.pyd",
+          "size": 10752,
+          "sha256": "dd643cdd3945ad22b1b86091e73cbd580d8dc7a92ab50c9c20c68449bf17e177"
+        },
+        {
+          "path": "_internal/chardet/pipeline/orchestrator__mypyc.cp311-win_amd64.pyd",
+          "size": 92672,
+          "sha256": "c8190ce7bae73aa5b49f901b2f967ed2bcd366130cac263589a1e4842f108708"
+        },
+        {
+          "path": "_internal/chardet/pipeline/postprocess.cp311-win_amd64.pyd",
+          "size": 10752,
+          "sha256": "5d1969425d55520c079b1bcd885f87616ce36706cd608f8bcdaff288d483a9e5"
+        },
+        {
+          "path": "_internal/chardet/pipeline/postprocess__mypyc.cp311-win_amd64.pyd",
+          "size": 102400,
+          "sha256": "33c8da0821a3e1eeadd1cc5375570dc9254ad2bb2286e316f94c2607bd45467c"
+        },
+        {
+          "path": "_internal/chardet/pipeline/statistical.cp311-win_amd64.pyd",
+          "size": 10752,
+          "sha256": "06aa5dd6772e3311db5e8395ba1d0d6882fd567ff2402713acf698995527ef9e"
+        },
+        {
+          "path": "_internal/chardet/pipeline/statistical__mypyc.cp311-win_amd64.pyd",
+          "size": 82432,
+          "sha256": "6656238d81e3c63ae6b37f3b9e76e44b1fda1d687be39407909fc863c60658ee"
+        },
+        {
+          "path": "_internal/chardet/pipeline/structural.cp311-win_amd64.pyd",
+          "size": 10752,
+          "sha256": "cbd126fb0b64ca3c8b112bc5d776db1943a37a614330fa78e60f1af4f9aa4a53"
+        },
+        {
+          "path": "_internal/chardet/pipeline/structural__mypyc.cp311-win_amd64.pyd",
+          "size": 82944,
+          "sha256": "1b220a7867b5d0862ace0a738623e2f5d2b10b073b93994113ad262905d4aabc"
+        },
+        {
+          "path": "_internal/chardet/pipeline/utf1632.cp311-win_amd64.pyd",
+          "size": 10752,
+          "sha256": "a576bd0264533bef1a1858ea89f57d4701fa0645c8d34b2cee8f25301e55dcde"
+        },
+        {
+          "path": "_internal/chardet/pipeline/utf1632__mypyc.cp311-win_amd64.pyd",
+          "size": 59904,
+          "sha256": "f7d7e61c3127f34cee22ecd146b729c88352c6b37abb0336712e3733616f3192"
+        },
+        {
+          "path": "_internal/chardet/pipeline/utf8.cp311-win_amd64.pyd",
+          "size": 10752,
+          "sha256": "6787e99debd5d9b68366b62a224c49213e9a58f309bc0fe29edfacc2287e1b6f"
+        },
+        {
+          "path": "_internal/chardet/pipeline/utf8__mypyc.cp311-win_amd64.pyd",
+          "size": 47104,
+          "sha256": "9e9b25abe85321dda63c6c8563bf1bc8c14b91343d6f4cab142994d823b32d62"
+        },
+        {
+          "path": "_internal/chardet/pipeline/validity.cp311-win_amd64.pyd",
+          "size": 10752,
+          "sha256": "47376c1b8a8bbe911dcd5ee599fb0a4dfc2725ed3a83fa384a8b73a3cf077d6a"
+        },
+        {
+          "path": "_internal/chardet/pipeline/validity__mypyc.cp311-win_amd64.pyd",
+          "size": 35840,
+          "sha256": "dc2e13478625d1b86386dc2813b655c3814d797c1c315bb438ede7df8f3844de"
+        },
+        {
+          "path": "_internal/chardet/py.typed",
+          "size": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
         },
         {
           "path": "_internal/clr_loader/ffi/dlls/amd64/ClrLoader.dll",
@@ -375,9 +560,104 @@
           "sha256": "0db5477422f5bb352db9259142a5b756a5ad58ba293743bd70ce8a0dfdbb8d36"
         },
         {
+          "path": "_internal/numpy/core/_multiarray_tests.cp311-win_amd64.pyd",
+          "size": 65024,
+          "sha256": "f3692f2ec733a337c6cf82d46a0ab80c3c4f266ee14b86b9ba046d376c5981ec"
+        },
+        {
+          "path": "_internal/numpy/core/_multiarray_umath.cp311-win_amd64.pyd",
+          "size": 2836992,
+          "sha256": "39b4ccfaf5e8488f8f081de775d900177e16e2bac013ff47daab8104535a5dde"
+        },
+        {
+          "path": "_internal/numpy/fft/_pocketfft_internal.cp311-win_amd64.pyd",
+          "size": 110080,
+          "sha256": "216121877fcc8ae08ddef1300ba049fc5b71e1dccace8bbae5bafc4f25169419"
+        },
+        {
+          "path": "_internal/numpy/linalg/_umath_linalg.cp311-win_amd64.pyd",
+          "size": 106496,
+          "sha256": "f30a170791fdebb01980338e5792fc7912e6c4788b8d353763d787dcc966ff37"
+        },
+        {
+          "path": "_internal/numpy/random/_bounded_integers.cp311-win_amd64.pyd",
+          "size": 257024,
+          "sha256": "904d946ecf643af9724144a12c2514d15267faff72bbd37b91764ada51073f56"
+        },
+        {
+          "path": "_internal/numpy/random/_common.cp311-win_amd64.pyd",
+          "size": 175104,
+          "sha256": "9c394a4ac9692e8ec78f2d09d4cdcb02f9cfb5895b7c71eaa618fb9482ba45b7"
+        },
+        {
+          "path": "_internal/numpy/random/_generator.cp311-win_amd64.pyd",
+          "size": 695296,
+          "sha256": "1c31a4f50ae574c65fb88269c933fa81748fe86d0e2231c4fddbb81cd5a2971c"
+        },
+        {
+          "path": "_internal/numpy/random/_mt19937.cp311-win_amd64.pyd",
+          "size": 75264,
+          "sha256": "84d665e895808e9adff8e70fe0a6e405bddb2c893166be1a839f799897b2004e"
+        },
+        {
+          "path": "_internal/numpy/random/_pcg64.cp311-win_amd64.pyd",
+          "size": 83456,
+          "sha256": "01eb7e419e28f8b4eb19e4cd78432f2b7eea11dff3be8f277ab74b137e54af83"
+        },
+        {
+          "path": "_internal/numpy/random/_philox.cp311-win_amd64.pyd",
+          "size": 70144,
+          "sha256": "6b23df7f923d5e6a2f2b5a253b93b2bb3ca98c973b64bc772aae01fd63d32a78"
+        },
+        {
+          "path": "_internal/numpy/random/_sfc64.cp311-win_amd64.pyd",
+          "size": 50688,
+          "sha256": "ed651cda948d517d60912273de7495756bb89dde8dc0c084690b2137bbcb2a6a"
+        },
+        {
+          "path": "_internal/numpy/random/bit_generator.cp311-win_amd64.pyd",
+          "size": 163840,
+          "sha256": "4cfdb0b06a0d0a30cfe292cf2f67f28ce8df6baee28ebfa8045b0d9a7c0e22ea"
+        },
+        {
+          "path": "_internal/numpy/random/mtrand.cp311-win_amd64.pyd",
+          "size": 596992,
+          "sha256": "a4df645a77c51e07ff0c728b30c539c3035aa65cfbbc6814ff2c78c5eb2f4a03"
+        },
+        {
+          "path": "_internal/numpy.libs/libopenblas64__v0.3.23-293-gc2f4bdbb-gcc_10_3_0-2bde3a66a51006b2b53eb373ff767a3f.dll",
+          "size": 38168576,
+          "sha256": "57b87772bf676b5c2d718c79dddc9f039d79ec3319fee1398cc305adff7b69e5"
+        },
+        {
           "path": "_internal/Offharbour.ico",
           "size": 96712,
           "sha256": "f7160b50943e8c471a04dd124c06b24ffe1c683f70ff24ce431894fad016866e"
+        },
+        {
+          "path": "_internal/PIL/_imaging.cp311-win_amd64.pyd",
+          "size": 2386432,
+          "sha256": "338db35f14174040ae3fa5b246b8dd6d0a8264cec1ae64ea87c9446bbdebf193"
+        },
+        {
+          "path": "_internal/PIL/_imagingcms.cp311-win_amd64.pyd",
+          "size": 256512,
+          "sha256": "724caff7a771e080303e8da670a66202e59e34c9d080489a8d4d480f87913bce"
+        },
+        {
+          "path": "_internal/PIL/_imagingft.cp311-win_amd64.pyd",
+          "size": 1715712,
+          "sha256": "860437690a08fddeadb847fdac3492f065298e76cd31cecae3ab1ece41bc07d5"
+        },
+        {
+          "path": "_internal/PIL/_imagingtk.cp311-win_amd64.pyd",
+          "size": 14848,
+          "sha256": "ed15a6463f84a5afe408fac386da762eb9d292cdfbbf0633ec1ebbea8115f82c"
+        },
+        {
+          "path": "_internal/PIL/_webp.cp311-win_amd64.pyd",
+          "size": 530432,
+          "sha256": "cd326426beccfe8f560e20280d86a5c44cf06b605e7af15ae2af68e4193f1fbb"
         },
         {
           "path": "_internal/plugins/offharbour_deploy/__pycache__/launch_prepare.cpython-311.pyc",
@@ -396,8 +676,8 @@
         },
         {
           "path": "_internal/plugins/offharbour_deploy/plugin.json",
-          "size": 1415,
-          "sha256": "dc552c69aacd0bd6c71f4f27eb0b58fa8748ea536bd55fd3fca9acd2ca95ede0"
+          "size": 1413,
+          "sha256": "a1c003d2088ebe0b070156e8be58f689dd7b298d5bf13dcde01f334b515bbd94"
         },
         {
           "path": "_internal/plugins/offharbour_deploy/plugin.py",
@@ -535,6 +815,11 @@
           "sha256": "69e6228a0d35958183cc1812f07c565ce837b95eb51bd8a33acba9fa4f68d6c9"
         },
         {
+          "path": "_internal/pywin32_system32/pywintypes311.dll",
+          "size": 135168,
+          "sha256": "dcc14a7ed85a324e357eab7db970d8db61387c8b5d6baa23283aabd8300c4e09"
+        },
+        {
           "path": "_internal/schema/plugin.schema.json",
           "size": 2400,
           "sha256": "eaeabb57b5df302607b57580b2cf2714d4a15db010f7aec5e7162c54dfb5eb86"
@@ -616,8 +901,8 @@
         },
         {
           "path": "_internal/ui/index.html",
-          "size": 57979,
-          "sha256": "aff9731fa915ceed5a9b20c08b8b368665e1ecb37a393809324cbeec472344e7"
+          "size": 59911,
+          "sha256": "666fc061f2ed775a9ec21a694de4d045d337d18feff217c1dcaaf829d94eebca"
         },
         {
           "path": "_internal/ui/video.css",
@@ -638,6 +923,11 @@
           "path": "_internal/VCRUNTIME140.dll",
           "size": 119192,
           "sha256": "4d292623516f65c80482081e62d5dadb759dc16e851de5db24c3cbb57b87db83"
+        },
+        {
+          "path": "_internal/VCRUNTIME140_1.dll",
+          "size": 49528,
+          "sha256": "a113f192195f245f17389e6ecbed8005990bcb2476ddad33f7c4c6c86327afe5"
         },
         {
           "path": "_internal/webview/__init__.py",
@@ -940,9 +1230,19 @@
           "sha256": "00de0b2155308a29e0af42d3e5c40221cd1ea1fb30d2be55a408ab1b314d5b03"
         },
         {
+          "path": "_internal/win32/win32pdh.pyd",
+          "size": 33792,
+          "sha256": "d804e65654e9b20c41c04ed6aad48cd24a1951b90f1938abef50b155de63a374"
+        },
+        {
+          "path": "_internal/yaml/_yaml.cp311-win_amd64.pyd",
+          "size": 258560,
+          "sha256": "ee7df83fa5dca1467bfd841dc08189b10361f31700cf57a6aacddaf0c05706f4"
+        },
+        {
           "path": "Offharbour.exe",
-          "size": 6465737,
-          "sha256": "1e39978dbfa7bc75ad2da07bf2adb40a66f071639fb89108a4082e9a0ff6b09c"
+          "size": 10652122,
+          "sha256": "04cbd8874eaebb7ac0e0008be99c0b244adbd4b305a12e84b160b182f9fe13d6"
         },
         {
           "path": "Offharbour.exe.config",
@@ -950,7 +1250,184 @@
           "sha256": "0db5477422f5bb352db9259142a5b756a5ad58ba293743bd70ce8a0dfdbb8d36"
         }
       ],
-      "notes": ""
+      "notes": "Offharbour 1.5.0 launcher with runtime update support. Offharbour 0.6.0 Alpha Test requires launcher 1.5.0 or newer."
+    },
+    {
+      "kind": "runtime",
+      "id": "offharbour.runtime",
+      "version": "0.6.0-alpha.1",
+      "min_launcher": "1.5.0",
+      "client_builds": [
+        "13187581"
+      ],
+      "artifact": {
+        "url": "https://github.com/Landiesama/offharbour-launcher/releases/download/v1.5.0/Offharbour-runtime-0.6.0-alpha.1.zip",
+        "size": 1222291,
+        "sha256": "29ca36d40a7ccb52eb475db043f85a99cdca4587878b6cd157c3d232bfd62418"
+      },
+      "files": [
+        {
+          "path": "03_假服务器/data/_mapsinfo_blob0.bin",
+          "size": 152047,
+          "sha256": "e80d2c873a4a03513ddfb54b2d6f9e673d3e003f89377ef053dd67ca4b86f4b5"
+        },
+        {
+          "path": "03_假服务器/data/_mapsinfo_blob1.bin",
+          "size": 5,
+          "sha256": "548c607fd9d17bbb0321cab14a88d1a604c27a64f9aec1895b6a5b7c26c09d8c"
+        },
+        {
+          "path": "03_假服务器/data/_selftest_battle_flow/battle_MatchmakerComponent.onEnter.bin",
+          "size": 108,
+          "sha256": "78b3d3d358f8b3ad44c7e499892ce822f0e6577de37e4ff7735945bd149a06fd"
+        },
+        {
+          "path": "03_假服务器/data/_selftest_battle_flow/battle_MatchmakerComponent.onEnter.desc",
+          "size": 113,
+          "sha256": "e28c9dec2bdb01e2ff09818443264af905503c990f15f2c091fce53fb292479e"
+        },
+        {
+          "path": "03_假服务器/data/_selftest_battle_flow/battle_onGameRoomStateInit.bin",
+          "size": 51,
+          "sha256": "d6b1081510400532ef89ee463137efd7f57d7e9896fca9d9c259388616e99ab8"
+        },
+        {
+          "path": "03_假服务器/data/_selftest_battle_flow/battle_onGameRoomStateInit.desc",
+          "size": 101,
+          "sha256": "92a9cc1b228a554000e1d9031556cffa320a00b62e7cfd84331a7c27e35baff1"
+        },
+        {
+          "path": "03_假服务器/data/_selftest_battle_flow/battle_onPrepareingForBattle.bin",
+          "size": 18,
+          "sha256": "434a55a493a9c86743e80180175d4ce07a66fa753ac7d02fddc8edca0b246ece"
+        },
+        {
+          "path": "03_假服务器/data/_selftest_battle_flow/battle_onPrepareingForBattle.desc",
+          "size": 103,
+          "sha256": "8b2723d343e4a429ac77cdc0a3f6e6651eb5d01dc879b38de88731fd2a4dabd8"
+        },
+        {
+          "path": "03_假服务器/data/auxiliary_torpedo_boosters_13187581.json",
+          "size": 426,
+          "sha256": "919fc8ce3140ab1256ed4bd5231404715de6b79cf5abcba4a46b3b893dc8dff5"
+        },
+        {
+          "path": "03_假服务器/data/aviation_hybrid_squadrons_13187581.json",
+          "size": 16946,
+          "sha256": "bd93160fc29886b4014a02e2da4529d8c673086b73d30c3e256ed9811c4557b8"
+        },
+        {
+          "path": "03_假服务器/data/aviation_surface_squadrons_13187581.json",
+          "size": 13428,
+          "sha256": "95ef1190437a0b64ba35fc4d60c3412b2f4b2cbd5dcf8404e1c0923debbb50b3"
+        },
+        {
+          "path": "03_假服务器/data/battle_flow.txt",
+          "size": 22,
+          "sha256": "7c81c22ad75ae6a1646279713427392d2204b3a6ba5816ffae250b63f432cae9"
+        },
+        {
+          "path": "03_假服务器/data/battle_msgs.txt",
+          "size": 1193,
+          "sha256": "ebd7e2a6ff31c1824961211fe135e8cf109d7eb3e4926b15093b866b9e2cc31e"
+        },
+        {
+          "path": "03_假服务器/data/battle_switch.txt",
+          "size": 6,
+          "sha256": "4164e81d93a11946220c76b865f4d75c7fb725210ef47fb4c8b4bab5585e6b28"
+        },
+        {
+          "path": "03_假服务器/data/burst_modes_13187581.json",
+          "size": 8098,
+          "sha256": "020c8dd463c340bfd581ff3052fec22a313b8644c274b67daedcec3848a23671"
+        },
+        {
+          "path": "03_假服务器/data/client_settings.json",
+          "size": 101,
+          "sha256": "4490bc9daa1168450876a56dbea204c94ee782b6f50e4ea16d48bce008a2b84a"
+        },
+        {
+          "path": "03_假服务器/data/depth_charges_13187581.json",
+          "size": 696125,
+          "sha256": "96913ef452be22aac32fdeb5d4bf4b260ffe336b4d034d2213ecefc7c45f05a1"
+        },
+        {
+          "path": "03_假服务器/data/fleet_consumable_support_13187581.json",
+          "size": 856096,
+          "sha256": "08d09d91788f2b0a387b85fb83723b2b4c02fba64b248141ec7f5058fa48d80d"
+        },
+        {
+          "path": "03_假服务器/data/interactive_zone_contract_13187581.json",
+          "size": 7820,
+          "sha256": "c8330f4f905ab2fb5246b335f73ff695102fd1197e69e68597302be699d228e6"
+        },
+        {
+          "path": "03_假服务器/data/rage_mode_profiles_13187581.json",
+          "size": 96218,
+          "sha256": "fb339d346da02dbfc54c2744c55763cc85a3fc4154411fee7fec9b18349bd52d"
+        },
+        {
+          "path": "03_假服务器/data/smoke_screen_contract_13187581.json",
+          "size": 2662,
+          "sha256": "bd472e2b7be33e9f26b7f9f1bf05eff854e26e86a703a1fa2fbcf94b26a6ed1b"
+        },
+        {
+          "path": "03_假服务器/data/spotting_13187581.json",
+          "size": 162924,
+          "sha256": "e66d87c7b8302c23af522aecb84f6c26746983ba266b94eb18030878a7879213"
+        },
+        {
+          "path": "03_假服务器/data/training_consumable_overrides_13187581.json",
+          "size": 727,
+          "sha256": "acc5711238f87936ed3d3229b13e924f9880ed0ae199ed6572c631f8f953ec32"
+        },
+        {
+          "path": "03_假服务器/repair_crew_skills.cmd",
+          "size": 150,
+          "sha256": "6f44c64d234a7380fcb85d36b8daab303586160737690eabe1c9c3ba701bc5ab"
+        },
+        {
+          "path": "03_假服务器/repair_crew_skills.ps1",
+          "size": 1845,
+          "sha256": "b9cba1166aa1e235b246992f86cf8a11b7d9addc645c999dbf307adeb9f09431"
+        },
+        {
+          "path": "03_假服务器/start_server.cmd",
+          "size": 125,
+          "sha256": "8cda6a916e6b87e36a4697c6f53372a6519aa1578cb2f442a8500e2267e35d46"
+        },
+        {
+          "path": "03_假服务器/start_server.ps1",
+          "size": 2776,
+          "sha256": "4ec8e5ee37fc033f8b3bafc010d2e42e8fab955787fdb1614f24b5d8bf2fe889"
+        },
+        {
+          "path": "03_假服务器/stop_server.cmd",
+          "size": 124,
+          "sha256": "f52f8341a8bd763d46deb17c86f646fa238e52089ef799dc128fe01a3bc28dfe"
+        },
+        {
+          "path": "03_假服务器/stop_server.ps1",
+          "size": 1225,
+          "sha256": "63aee4ab675f62ac7631881c5a5f016712c8ae91f469baebf31f27cd1d726196"
+        },
+        {
+          "path": "03_假服务器/WowsServer.deps.json",
+          "size": 845,
+          "sha256": "835aaa42a1d967372b5d6031c157309d65236064fcff5114ddbd847c4656c66f"
+        },
+        {
+          "path": "03_假服务器/WowsServer.dll",
+          "size": 3168768,
+          "sha256": "de1bc7471932973f0512b9fef2ea7ef68808d8d19b1f43ee9ca676e450a08564"
+        },
+        {
+          "path": "03_假服务器/WowsServer.runtimeconfig.json",
+          "size": 447,
+          "sha256": "95505548c838f72a6a829fd5332dbc674c715ce26a216e9eb32bec8b5821eae2"
+        }
+      ],
+      "notes": "Offharbour 1.5.0 launcher with runtime update support. Offharbour 0.6.0 Alpha Test requires launcher 1.5.0 or newer."
     }
   ]
 }
