@@ -2,21 +2,21 @@
   "schema": 2,
   "component": "launcher",
   "channel": "stable",
-  "version": "1.5.0",
+  "version": "1.5.1",
   "minLauncher": "1.0.0",
   "files": [],
-  "notes": "Offharbour 1.5.0 launcher with runtime update support. Offharbour 0.6.0 Alpha Test requires launcher 1.5.0 or newer.",
+  "notes": "Offharbour Launcher 1.5.1 hotfix: recover a missing 01_模组包 cache from the mod repository, fix missing-bundle guidance, and update the runtime before first-run mod installation.",
   "components": [
     {
       "kind": "launcher",
       "id": "offharbour",
-      "version": "1.5.0",
+      "version": "1.5.1",
       "min_bundle": "0.5.0",
       "max_bundle": null,
       "artifact": {
-        "url": "https://github.com/Landiesama/offharbour-launcher/releases/download/v1.5.0/Offharbour-launcher-1.5.0.zip",
-        "size": 92657399,
-        "sha256": "1c87ffdc58b877186aa4de44d0c8ac9e63a42845f5d885a0a604b774b4bcd4b9"
+        "url": "https://github.com/Landiesama/offharbour-launcher/releases/download/v1.5.1/Offharbour-launcher-1.5.1.zip",
+        "size": 92654785,
+        "sha256": "517deb5a4375fa07fd84f8f9f8fff36d80ba7ff733ed4a99ea4589d3a7346d4c"
       },
       "files": [
         {
@@ -292,7 +292,7 @@
         {
           "path": "_internal/base_library.zip",
           "size": 1443565,
-          "sha256": "aad02f108a03948f19b77979467ae9cce0f5ed93e585cd173656cb7006a7e110"
+          "sha256": "f8086d4ab80eabe68a7e5a4e266b2767a23dae83a998afd160aa97af94f21df1"
         },
         {
           "path": "_internal/chardet/_kernel.cp311-win_amd64.pyd",
@@ -677,7 +677,7 @@
         {
           "path": "_internal/plugins/offharbour_deploy/plugin.json",
           "size": 1413,
-          "sha256": "a1c003d2088ebe0b070156e8be58f689dd7b298d5bf13dcde01f334b515bbd94"
+          "sha256": "85a718ceeef037015e4a7148df08ae49f41f1b5bb3d3a7f4cfe0ed11d918b206"
         },
         {
           "path": "_internal/plugins/offharbour_deploy/plugin.py",
@@ -901,8 +901,8 @@
         },
         {
           "path": "_internal/ui/index.html",
-          "size": 59911,
-          "sha256": "666fc061f2ed775a9ec21a694de4d045d337d18feff217c1dcaaf829d94eebca"
+          "size": 59993,
+          "sha256": "1bd379ed6648d359e1615893b32e315afba6b92556480995487817592f4b3169"
         },
         {
           "path": "_internal/ui/video.css",
@@ -1241,8 +1241,8 @@
         },
         {
           "path": "Offharbour.exe",
-          "size": 10652122,
-          "sha256": "04cbd8874eaebb7ac0e0008be99c0b244adbd4b305a12e84b160b182f9fe13d6"
+          "size": 10652664,
+          "sha256": "98f61384c5e222161cb2009b0fdfc84898dccc93457f1aa1b1a0f317e7816c71"
         },
         {
           "path": "Offharbour.exe.config",
@@ -1250,7 +1250,7 @@
           "sha256": "0db5477422f5bb352db9259142a5b756a5ad58ba293743bd70ce8a0dfdbb8d36"
         }
       ],
-      "notes": "Offharbour 1.5.0 launcher with runtime update support. Offharbour 0.6.0 Alpha Test requires launcher 1.5.0 or newer."
+      "notes": "Offharbour Launcher 1.5.1 hotfix: recover a missing 01_模组包 cache from the mod repository, fix missing-bundle guidance, and update the runtime before first-run mod installation."
     },
     {
       "kind": "runtime",
@@ -1261,7 +1261,7 @@
         "13187581"
       ],
       "artifact": {
-        "url": "https://github.com/Landiesama/offharbour-launcher/releases/download/v1.5.0/Offharbour-runtime-0.6.0-alpha.1.zip",
+        "url": "https://github.com/Landiesama/offharbour-launcher/releases/download/v1.5.1/Offharbour-runtime-0.6.0-alpha.1.zip",
         "size": 1222291,
         "sha256": "29ca36d40a7ccb52eb475db043f85a99cdca4587878b6cd157c3d232bfd62418"
       },
@@ -1427,7 +1427,7 @@
           "sha256": "95505548c838f72a6a829fd5332dbc674c715ce26a216e9eb32bec8b5821eae2"
         }
       ],
-      "notes": "Offharbour 1.5.0 launcher with runtime update support. Offharbour 0.6.0 Alpha Test requires launcher 1.5.0 or newer."
+      "notes": "Offharbour Launcher 1.5.1 hotfix: recover a missing 01_模组包 cache from the mod repository, fix missing-bundle guidance, and update the runtime before first-run mod installation."
     }
   ]
 }
