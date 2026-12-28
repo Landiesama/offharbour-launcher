@@ -2,21 +2,21 @@
   "schema": 2,
   "component": "launcher",
   "channel": "stable",
-  "version": "1.5.1",
+  "version": "1.5.2",
   "minLauncher": "1.0.0",
   "files": [],
-  "notes": "Offharbour 0.6.0 Alpha 2 runtime hotfix: use framework-dependent .NET 8 configuration and remove legacy self-contained runtime files before startup.",
+  "notes": "Offharbour Launcher 1.5.2 runtime cleanup hotfix and Offharbour 0.6.0 Alpha 2 .NET 8 runtime fix.",
   "components": [
     {
       "kind": "launcher",
       "id": "offharbour",
-      "version": "1.5.1",
+      "version": "1.5.2",
       "min_bundle": "0.5.0",
       "max_bundle": null,
       "artifact": {
-        "url": "https://github.com/Landiesama/offharbour-launcher/releases/download/v1.5.1/Offharbour-launcher-1.5.1.zip",
-        "size": 92654785,
-        "sha256": "517deb5a4375fa07fd84f8f9f8fff36d80ba7ff733ed4a99ea4589d3a7346d4c"
+        "url": "https://github.com/Landiesama/offharbour-launcher/releases/download/v1.5.2/Offharbour-launcher-1.5.2.zip",
+        "size": 92658401,
+        "sha256": "3978baf0f2f5b6957066f4cae866ece4a36db6c40657114b89f629aae3bcc37c"
       },
       "files": [
         {
@@ -292,7 +292,7 @@
         {
           "path": "_internal/base_library.zip",
           "size": 1443565,
-          "sha256": "f8086d4ab80eabe68a7e5a4e266b2767a23dae83a998afd160aa97af94f21df1"
+          "sha256": "b265817648ff9c76ad78727d0c2d59424f1bc3a7571ebf0f62f235aae154c8fb"
         },
         {
           "path": "_internal/chardet/_kernel.cp311-win_amd64.pyd",
@@ -677,7 +677,7 @@
         {
           "path": "_internal/plugins/offharbour_deploy/plugin.json",
           "size": 1413,
-          "sha256": "85a718ceeef037015e4a7148df08ae49f41f1b5bb3d3a7f4cfe0ed11d918b206"
+          "sha256": "715f24679dc2acc6ee8b9ff0f30e13e50ec5cfaab1c29d9b02281aea10a6b3e2"
         },
         {
           "path": "_internal/plugins/offharbour_deploy/plugin.py",
@@ -1241,8 +1241,8 @@
         },
         {
           "path": "Offharbour.exe",
-          "size": 10652664,
-          "sha256": "98f61384c5e222161cb2009b0fdfc84898dccc93457f1aa1b1a0f317e7816c71"
+          "size": 10654037,
+          "sha256": "7846a4e6698413d07db2f25ea1bf3476732db85d0458df0661428b1a64276c50"
         },
         {
           "path": "Offharbour.exe.config",
@@ -1250,7 +1250,7 @@
           "sha256": "0db5477422f5bb352db9259142a5b756a5ad58ba293743bd70ce8a0dfdbb8d36"
         }
       ],
-      "notes": "Offharbour 0.6.0 Alpha 2 runtime hotfix: use framework-dependent .NET 8 configuration and remove legacy self-contained runtime files before startup."
+      "notes": "Offharbour Launcher 1.5.2 runtime cleanup hotfix and Offharbour 0.6.0 Alpha 2 .NET 8 runtime fix."
     },
     {
       "kind": "runtime",
@@ -1261,7 +1261,7 @@
         "13187581"
       ],
       "artifact": {
-        "url": "https://github.com/Landiesama/offharbour-launcher/releases/download/v1.5.1/Offharbour-runtime-0.6.0-alpha.2.zip",
+        "url": "https://github.com/Landiesama/offharbour-launcher/releases/download/v1.5.2/Offharbour-runtime-0.6.0-alpha.2.zip",
         "size": 1222291,
         "sha256": "a7fa6d656ebda07fae07b55cb7c6708c635599aa41a0aa6ac08f9ee6630f9524"
       },
@@ -1611,7 +1611,7 @@
         "03_假服务器/System.Xml.XPath.XDocument.dll",
         "03_假服务器/WindowsBase.dll"
       ],
-      "notes": "Offharbour 0.6.0 Alpha 2 runtime hotfix: use framework-dependent .NET 8 configuration and remove legacy self-contained runtime files before startup."
+      "notes": "Offharbour Launcher 1.5.2 runtime cleanup hotfix and Offharbour 0.6.0 Alpha 2 .NET 8 runtime fix."
     }
   ]
 }
