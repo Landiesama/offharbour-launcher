@@ -2,21 +2,21 @@
   "schema": 2,
   "component": "launcher",
   "channel": "stable",
-  "version": "1.5.3",
+  "version": "1.5.4",
   "minLauncher": "1.0.0",
   "files": [],
-  "notes": "Launcher 1.5.3 hides standalone runtime update UI; Update Mod applies paired runtime first. Alpha4 runtime/server and mod update.",
+  "notes": "Offharbour Launcher 1.5.4 fixes launcher self-update wait, diagnostics and rollback. Runtime Alpha4 remains paired with the mod update.",
   "components": [
     {
       "kind": "launcher",
       "id": "offharbour",
-      "version": "1.5.3",
+      "version": "1.5.4",
       "min_bundle": "0.5.0",
       "max_bundle": null,
       "artifact": {
-        "url": "https://github.com/Landiesama/offharbour-launcher/releases/download/v1.5.3/Offharbour-launcher-1.5.3.zip",
-        "size": 92659903,
-        "sha256": "77231de575af0f0f94849c2c07bbb2c7e6b79cd097dc7ccd252cb0fba519d153"
+        "url": "https://github.com/Landiesama/offharbour-launcher/releases/download/v1.5.4/Offharbour-launcher-1.5.4.zip",
+        "size": 92660504,
+        "sha256": "6d0ce8b6dcef6a17f64f35d65d47254fb2f6ede95d485b91110ab43c44b9946b"
       },
       "files": [
         {
@@ -292,7 +292,7 @@
         {
           "path": "_internal/base_library.zip",
           "size": 1443565,
-          "sha256": "b81ba17f4216bf1ce6cd61dda4c8895239ceddaad3a962727145b42506df31ff"
+          "sha256": "47c11879d8b125d9421ca8c20c58bb400ec08df89f685c14ffa6cd9b7172b1a6"
         },
         {
           "path": "_internal/chardet/_kernel.cp311-win_amd64.pyd",
@@ -677,7 +677,7 @@
         {
           "path": "_internal/plugins/offharbour_deploy/plugin.json",
           "size": 1413,
-          "sha256": "cf6b0762c1efdf018a4387d938ef2d0161e2c08370a04b6730855b010caf14be"
+          "sha256": "f1b64684ef77da953f42f6bb3dad51aad17f50037b5e0d90b23b6fe4520fd2e8"
         },
         {
           "path": "_internal/plugins/offharbour_deploy/plugin.py",
@@ -1241,8 +1241,8 @@
         },
         {
           "path": "Offharbour.exe",
-          "size": 10655079,
-          "sha256": "86f422396c8c9b22364ace4c2ef731151d0b95242d03f3424901283679ea8bc1"
+          "size": 10655872,
+          "sha256": "7824f36ff493fcc9fea08a702f39bfd3ba601bcbfaea5b1b4c9f3ecfaa292cf4"
         },
         {
           "path": "Offharbour.exe.config",
@@ -1250,7 +1250,7 @@
           "sha256": "0db5477422f5bb352db9259142a5b756a5ad58ba293743bd70ce8a0dfdbb8d36"
         }
       ],
-      "notes": "Launcher 1.5.3 hides standalone runtime update UI; Update Mod applies paired runtime first. Alpha4 runtime/server and mod update."
+      "notes": "Offharbour Launcher 1.5.4 fixes launcher self-update wait, diagnostics and rollback. Runtime Alpha4 remains paired with the mod update."
     },
     {
       "kind": "runtime",
@@ -1456,7 +1456,7 @@
         "03_假服务器/System.Xml.XPath.XDocument.dll",
         "03_假服务器/WindowsBase.dll"
       ],
-      "notes": "Launcher 1.5.3 hides standalone runtime update UI; Update Mod applies paired runtime first. Alpha4 runtime/server and mod update."
+      "notes": "Offharbour Launcher 1.5.4 fixes launcher self-update wait, diagnostics and rollback. Runtime Alpha4 remains paired with the mod update."
     }
   ]
 }
