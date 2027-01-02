@@ -2,21 +2,21 @@
   "schema": 2,
   "component": "launcher",
   "channel": "stable",
-  "version": "1.5.4",
+  "version": "1.5.5",
   "minLauncher": "1.0.0",
   "files": [],
-  "notes": "Offharbour Launcher 1.5.4 fixes launcher self-update wait, diagnostics and rollback. Runtime Alpha4 remains paired with the mod update.",
+  "notes": "Offharbour Launcher 1.5.5 adds the feedback QQ group 1047024551 notice in the existing footer row. Runtime and mod components remain at 0.6.0-alpha.4.",
   "components": [
     {
       "kind": "launcher",
       "id": "offharbour",
-      "version": "1.5.4",
+      "version": "1.5.5",
       "min_bundle": "0.5.0",
       "max_bundle": null,
       "artifact": {
-        "url": "https://github.com/Landiesama/offharbour-launcher/releases/download/v1.5.4/Offharbour-launcher-1.5.4.zip",
-        "size": 92660504,
-        "sha256": "6d0ce8b6dcef6a17f64f35d65d47254fb2f6ede95d485b91110ab43c44b9946b"
+        "url": "https://github.com/Landiesama/offharbour-launcher/releases/download/v1.5.5/Offharbour-launcher-1.5.5.zip",
+        "size": 92660685,
+        "sha256": "2e3211c3c130b09beae7a81b3d3519a1fd7c26fbd146dde2f4bd700624b72b3d"
       },
       "files": [
         {
@@ -292,7 +292,7 @@
         {
           "path": "_internal/base_library.zip",
           "size": 1443565,
-          "sha256": "47c11879d8b125d9421ca8c20c58bb400ec08df89f685c14ffa6cd9b7172b1a6"
+          "sha256": "159e20fdf6e5723bd9b20809af6948ec80565c0c0bce1e7013e0a54cff6923a0"
         },
         {
           "path": "_internal/chardet/_kernel.cp311-win_amd64.pyd",
@@ -677,7 +677,7 @@
         {
           "path": "_internal/plugins/offharbour_deploy/plugin.json",
           "size": 1413,
-          "sha256": "f1b64684ef77da953f42f6bb3dad51aad17f50037b5e0d90b23b6fe4520fd2e8"
+          "sha256": "88a455d7ce7c6515dd8d880595c910b3e06b49b248129d664bcaf5b7f30c75e0"
         },
         {
           "path": "_internal/plugins/offharbour_deploy/plugin.py",
@@ -901,8 +901,8 @@
         },
         {
           "path": "_internal/ui/index.html",
-          "size": 60734,
-          "sha256": "d37cc8b426421b5a6a8e3ebab5c03942058936cfde61131ed54b8db488fd61c3"
+          "size": 61005,
+          "sha256": "ce71f95893f94045241eda02bc51c10c576e94c66d7438e459126e7fb7bc5611"
         },
         {
           "path": "_internal/ui/video.css",
@@ -1242,7 +1242,7 @@
         {
           "path": "Offharbour.exe",
           "size": 10655872,
-          "sha256": "7824f36ff493fcc9fea08a702f39bfd3ba601bcbfaea5b1b4c9f3ecfaa292cf4"
+          "sha256": "d6dd46fda1125d5a0c03cc33685b0a1615b7fac234c42b3ec65bef4e8526f9de"
         },
         {
           "path": "Offharbour.exe.config",
@@ -1250,7 +1250,7 @@
           "sha256": "0db5477422f5bb352db9259142a5b756a5ad58ba293743bd70ce8a0dfdbb8d36"
         }
       ],
-      "notes": "Offharbour Launcher 1.5.4 fixes launcher self-update wait, diagnostics and rollback. Runtime Alpha4 remains paired with the mod update."
+      "notes": "Offharbour Launcher 1.5.5 adds the feedback QQ group 1047024551 notice in the existing footer row. Runtime and mod components remain at 0.6.0-alpha.4."
     },
     {
       "kind": "runtime",
